@@ -1,5 +1,7 @@
 # 数码兽 生命手环 快速培养进化攻略
 
+攻略来源https://ruisan.blog.jp/archives/9982716.html
+
 欢迎查阅本Github站内百科形式提供的速刷攻略
 
 **攻略内容包含：**<br>
