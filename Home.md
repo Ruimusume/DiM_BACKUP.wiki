@@ -49,7 +49,7 @@
 
 ***
 # 快速获得大量活力（Vital）
-这里需要使用CH431A刷写VS_MEMORY_Gain_Vitality.zip的文件<br>
+这里需要使用CH431A刷写<a href="https://github.com/Ruimusume/DiM_CARD/releases/tag/2.1.0.13" target="_blank" title="">VS_MEMORY_Gain_Vitality.zip</a>的文件<br>
 针对自己数码兽的等级阶段使用VS卡
 
 使用VS MEMORY战斗后，无论输赢都会额外（BONUS）获得300点活力<br>
