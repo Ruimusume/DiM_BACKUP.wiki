@@ -21,7 +21,8 @@
 利用铅笔的“铅(Pb)”对电路板某处地方导电达成手环的时间单位“分(min)”变成“秒(s)”来计算。
 
 拆卸手环修改视频：https://www.youtube.com/watch?v=_pKUCyT7_2I<br>
-![铅笔导电点](https://livedoor.blogimg.jp/ruimusume/imgs/a/6/a664f6b8.png)<br>
+<div align="center">
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/a/6/a664f6b8.png"></div>
 （是否成功需要开关机手环查看效果，请多次开关机手环或摇晃手环判断不会恢复初始时间速度后再装回去）
 ***
 # 心率欺骗方法
@@ -30,6 +31,11 @@
 「额外硬件支持」提到需要 **美纹纸胶带**，其实这个也需要一点贴上心率检测处挡着就好了，大家可以去模型店五金店去借用下一点点就好
 
 **手环判断心率规则：**<br>
-贴上美纹纸后测试心率的时候摇动手环即可快速判断心率，你也可以理解为只要有东西挡住测心率的绿灯摇晃就可以获得心率数值<br>
-![美纹纸胶带](https://livedoor.blogimg.jp/ruimusume/imgs/4/f/4fd0878c.jpg)<br>
-![美纹纸胶带使用示意图](https://livedoor.blogimg.jp/ruimusume/imgs/1/8/18377769.jpg)<br>
+贴上美纹纸后测试心率的时候摇动手环即可快速判断心率<br>
+你也可以理解为只要有东西挡住测心率的绿灯摇晃就可以获得心率数值<br>
+<div align="center">
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/4/f/4fd0878c.jpg"><br>
+美纹纸胶带
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/1/8/18377769.jpg"><br>
+美纹纸胶带使用示意图
+</div>
