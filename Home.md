@@ -6,7 +6,7 @@
 速刷硬件需求<br>
 加速时间调整<br>
 心率欺骗方法<br>
-快速获得大量活力<br>
+快速获得大量活力（Vital）<br>
 奖杯x2获得方法
 ***
 # 速刷硬件需求
@@ -40,3 +40,11 @@
 美纹纸胶带使用示意图<br>
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/1/8/18377769.jpg">
 </div>
+
+***
+# 快速获得大量活力（Vital）
+这里需要使用CH431A刷写VS_MEMORY_Gain_Vitality.zip的文件<br>
+针对自己数码兽的等级阶段使用VS卡
+
+使用VS MEMORY战斗后，无论输赢都会额外（BONUS）获得300点活力<br>
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/3/d/3d436dde.jpg"><br>
