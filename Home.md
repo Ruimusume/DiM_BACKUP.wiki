@@ -48,3 +48,5 @@
 
 使用VS MEMORY战斗后，无论输赢都会额外（BONUS）获得300点活力<br>
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/3/d/3d436dde.jpg"><br>
+
+如数码兽目前阶段活力值超过一半的情况下可以尝试挑战更高阶级的数码兽，例如成长期挑战成熟期<br>
