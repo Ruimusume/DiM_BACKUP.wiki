@@ -20,10 +20,12 @@
 加速时间是对手环硬件电路板进行调整，你需要拆开手环，利用铅笔的“铅(Pb)”对电路板某处地方导电达成手环的时间单位“分(min)”变成“秒(s)”来计算。
 
 拆卸手环修改视频：https://www.youtube.com/watch?v=_pKUCyT7_2I<br>
-![](https://livedoor.blogimg.jp/ruimusume/imgs/a/6/a664f6b8.png)<br>
+![铅笔导电点](https://livedoor.blogimg.jp/ruimusume/imgs/a/6/a664f6b8.png)<br>
 （是否成功需要开关机手环查看效果，请多次开关机手环或摇晃手环判断不会恢复初始时间速度后再装回去）
 ***
 # 心率欺骗方法
 网上说法教程各式各样，这里的提供最省钱最可观效果的方法
 
 「额外硬件支持」提到需要 **美纹纸胶带**，其实这个也需要一点贴上心率检测处挡着就好了，大家可以去模型店五金店去借用下一点点就好
+![美纹纸胶带](https://livedoor.blogimg.jp/ruimusume/imgs/4/f/4fd0878c.jpg)<br>
+![美纹纸胶带使用示意图](https://livedoor.blogimg.jp/ruimusume/imgs/1/8/18377769.jpg)<br>
