@@ -50,3 +50,9 @@
 <div align="center"><img src="https://livedoor.blogimg.jp/ruimusume/imgs/3/d/3d436dde.jpg"></div><br>
 
 如数码兽目前阶段活力值超过一半的情况下可以尝试挑战更高阶级的数码兽，例如成长期挑战成熟期<br>
+
+***
+# 奖杯x2获得方法
+奖杯只能通过任务获得利用HARD MISSION完成5次任务，一天就可以获得10个奖杯<br>
+用手大幅度快速摇动手环完成基本都是可以获得x2的奖杯<br>
+再通过修改手环时间到23:59分等待第二天00:00到来后，任务就会重置，然后再调整数码兽活动时间再完成HARD MISSION
