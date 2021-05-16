@@ -34,6 +34,8 @@
 **手环判断心率规则：**<br>
 贴上美纹纸后测试心率的时候摇动手环即可快速判断心率<br>
 你也可以理解为只要有东西挡住测心率的绿灯摇晃就可以获得心率数值<br>
+
+心率模块判断测试演示：https://youtu.be/9e6EK-imxPQ
 <div align="center">
 美纹纸胶带<br>
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/4/f/4fd0878c.jpg"><br>
