@@ -22,8 +22,9 @@
 
 拆卸手环修改视频：https://www.youtube.com/watch?v=_pKUCyT7_2I<br>
 <div align="center">
-<img src="https://livedoor.blogimg.jp/ruimusume/imgs/a/6/a664f6b8.png"></div>
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/a/6/a664f6b8.png"></div><br>
 （是否成功需要开关机手环查看效果，请多次开关机手环或摇晃手环判断不会恢复初始时间速度后再装回去）
+
 ***
 # 心率欺骗方法
 网上说法教程各式各样，这里的提供最省钱最可观效果的方法
@@ -34,8 +35,8 @@
 贴上美纹纸后测试心率的时候摇动手环即可快速判断心率<br>
 你也可以理解为只要有东西挡住测心率的绿灯摇晃就可以获得心率数值<br>
 <div align="center">
+美纹纸胶带<br>
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/4/f/4fd0878c.jpg"><br>
-美纹纸胶带
-<img src="https://livedoor.blogimg.jp/ruimusume/imgs/1/8/18377769.jpg"><br>
-美纹纸胶带使用示意图
+美纹纸胶带使用示意图<br>
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/1/8/18377769.jpg">
 </div>
