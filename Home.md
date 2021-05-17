@@ -80,5 +80,5 @@ VS卡本来就是读取写入数码兽信息进行对战的，这就是个消耗
 
 如果有什么疑问请在这里提问 https://github.com/Ruimusume/DiM_CARD/issues
 
-操作演示
+操作演示<br>
 https://www.youtube.com/watch?v=p-sVhCFO4vM
