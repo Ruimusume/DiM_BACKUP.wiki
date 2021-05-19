@@ -1,6 +1,6 @@
 # 数码兽 生命手环 快速培养进化攻略
 
-<div align="center"><img src="https://livedoor.blogimg.jp/ruimusume/imgs/6/7/675c76f9.jpg"></div>
+<div align="center"><img src="https://livedoor.blogimg.jp/ruimusume/imgs/7/3/7347db81.jpg"></div>
 
 攻略来源https://ruisan.blog.jp/archives/9982716.html
 
