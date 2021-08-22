@@ -1,11 +1,9 @@
 DiM CARD bin Sprite Dump<br>
-教程来源by BRV64@twi<br />
+<br />
 本教程来源：https://ruisan.blog.jp/archives/10646724.html
 
 这里教程单纯介绍如何导出bin文件内的素材图形
 
-首先下载需要的工具Sprite_Inject（发布者原地址）<br>
-https://mega.nz/folder/0x8XTCwL#JxZ-v5tVnI0mBtYoYlUEgw
 
 Sprite_Inject功能除了导出图形素材之外还包含MOD修改封包，封包教程这里不提
 
