@@ -7,10 +7,10 @@ DiM CARD bin Sprite Dump<br>
 
 Sprite_Inject功能除了导出图形素材之外还包含MOD修改封包，封包教程这里不提
 
-**拿INFINITE TIDE为例子**<br />
+**拿拿GUILMON GP vol.01为例子为例子**<br />
 1.把bin文件修改名称和格式为dim.dim<br />
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/2/f/2f18c642.jpg"><br /><br />
 2.然后运行Sprite_Inject等待生成DIM文件夹<br />
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/d/1/d1bc283e.jpg"><br /><br />
 3.文件夹内就是这个bin的全部图形素材<br />
-<img src="https://livedoor.blogimg.jp/ruimusume/imgs/7/d/7da5439e.jpg">
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/3/5/35851f60.png">
