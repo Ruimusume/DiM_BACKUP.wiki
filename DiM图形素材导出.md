@@ -1,6 +1,6 @@
 DiM CARD bin Sprite Dump<br>
 <br />
-本教程来源：https://ruisan.blog.jp/archives/10646724.html
+本教程来源&工具购买：https://ruisan.blog.jp/archives/10646724.html
 
 这里教程单纯介绍如何导出bin文件内的素材图形
 
