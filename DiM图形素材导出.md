@@ -7,7 +7,7 @@ DiM CARD bin Sprite Dump<br>
 
 Sprite_Inject功能除了导出图形素材之外还包含MOD修改封包，封包教程这里不提
 
-**拿GUILMON GP vol.01为例子为例子**<br />
+**拿RYUDAMON为例子为例子**<br />
 1.把bin文件修改名称和格式为dim.dim<br />
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/2/f/2f18c642.jpg"><br /><br />
 2.然后运行Sprite_Inject等待生成DIM文件夹<br />
