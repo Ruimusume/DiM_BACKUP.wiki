@@ -61,8 +61,8 @@
 5.生成的VS_MOD.bin就可以无限使用并且是秒杀直接胜利<br />
 ※秒杀文件用于快速获得活力值和刷胜利次数用，可直接用究极体制作<br />
 
-使用自制必胜VS MEMORY战斗后必定能获得大量活力<br>
-<div align="center"><img src="https://livedoor.blogimg.jp/ruimusume/imgs/3/d/3d436dde.jpg"></div><br>
+使用自制必胜VS MEMORY战斗后必定能获得大量活力，下面是阶段活力获得数值<br>
+<div align="center"><img src="https://livedoor.blogimg.jp/ruimusume/imgs/e/6/e6851ca5.png"></div><br>
 
 如数码兽目前阶段活力值超过一半的情况下可以尝试挑战更高阶级的数码兽，例如成长期挑战成熟期<br>
 
