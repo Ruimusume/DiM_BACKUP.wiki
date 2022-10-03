@@ -51,10 +51,17 @@
 
 ***
 # 快速获得大量活力（Vital）
-这里需要使用CH431A刷写<a href="https://github.com/Ruimusume/DiM_CARD/releases/tag/2.1.0.13" target="_blank" title="">VS_MEMORY_Gain_Vitality.zip</a>的文件<br>
-针对自己数码兽的等级阶段使用VS卡
+这里自行用<a href="https://github.com/Ruimusume/DiM_CARD/releases/tag/2.1.0.13" target="_blank" title="">VS_MOD_TOOL_2022.zip</a>的文件制作必胜VS数据；
 
-使用VS MEMORY战斗后，无论输赢都会额外（BONUS）获得300点活力<br>
+### 秒杀战斗数据制作教程（Instakill VS MOD）：<br />
+1.使用VS卡读取数码兽到卡里;<br />
+2.用AsProgrammer读取VS卡的数据;<br />
+3.然后保存命名为VS.bin;<br />
+4.把VS.bin放入VS_MOD_TOOL_(BETA)文件夹里，然后运行VS_MOD_TOOL_(BETA).exe;<br />
+5.生成的VS_MOD.bin就可以无限使用并且是秒杀直接胜利;<br />
+※秒杀文件用于快速获得活力值和刷胜利次数用，可直接用究极体制作<br />
+
+使用自制必胜VS MEMORY战斗后必定能获得大量活力<br>
 <div align="center"><img src="https://livedoor.blogimg.jp/ruimusume/imgs/3/d/3d436dde.jpg"></div><br>
 
 如数码兽目前阶段活力值超过一半的情况下可以尝试挑战更高阶级的数码兽，例如成长期挑战成熟期<br>
