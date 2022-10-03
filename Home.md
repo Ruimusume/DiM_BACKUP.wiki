@@ -51,7 +51,7 @@
 
 ***
 # 快速获得大量活力（Vital）
-这里自行用<a href="https://github.com/Ruimusume/DiM_CARD/releases/tag/2.1.0.13" target="_blank" title="">VS_MOD_TOOL_2022.zip</a>的文件制作必胜VS数据；
+这里自行用<a href="https://github.com/Ruimusume/DiM_CARD/releases/tag/2.1.0.13" target="_blank" title="">VS_MOD_TOOL_2022.zip</a>的文件制作必胜VS数据
 
 ### 秒杀战斗数据制作教程（Instakill VS MOD）：<br />
 1.使用VS卡读取数码兽到卡里;<br />
