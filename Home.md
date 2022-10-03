@@ -54,11 +54,11 @@
 这里自行用<a href="https://github.com/Ruimusume/DiM_CARD/releases/tag/2.1.0.13" target="_blank" title="">VS_MOD_TOOL_2022.zip</a>的文件制作必胜VS数据
 
 ### 秒杀战斗数据制作教程（Instakill VS MOD）：<br />
-1.使用VS卡读取数码兽到卡里;<br />
-2.用AsProgrammer读取VS卡的数据;<br />
-3.然后保存命名为VS.bin;<br />
-4.把VS.bin放入VS_MOD_TOOL_(BETA)文件夹里，然后运行VS_MOD_TOOL_(BETA).exe;<br />
-5.生成的VS_MOD.bin就可以无限使用并且是秒杀直接胜利;<br />
+1.使用VS卡读取数码兽到卡里<br />
+2.用AsProgrammer读取VS卡的数据<br />
+3.然后保存命名为VS.bin<br />
+4.把VS.bin放入VS_MOD_TOOL_(BETA)文件夹里，然后运行VS_MOD_TOOL_(BETA).exe<br />
+5.生成的VS_MOD.bin就可以无限使用并且是秒杀直接胜利<br />
 ※秒杀文件用于快速获得活力值和刷胜利次数用，可直接用究极体制作<br />
 
 使用自制必胜VS MEMORY战斗后必定能获得大量活力<br>
