@@ -1,5 +1,5 @@
 DiM CARD bin Sprite Dump v11<br>
-修复图片导出上限问题 [#13](https://github.com/Ruimusume/DiM_BACKUP/issues/13)<br />
+修复图片导出上限问题支持BE数据解包 [#13](https://github.com/Ruimusume/DiM_BACKUP/issues/13)<br />
 <br />
 本教程来源&工具购买：https://ruisan.blog.jp/archives/10646724.html
 
