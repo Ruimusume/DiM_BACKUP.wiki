@@ -2,15 +2,16 @@ DiM CARD bin Sprite Dump<br>
 <br />
 本教程来源&工具购买：https://ruisan.blog.jp/archives/10646724.html
 
-这里教程单纯介绍如何导出bin文件内的素材图形
+**拿AGUMON为例子为例子**<br />
+1.1.直接把bin拖到Sprite Inject.exe上即可解包图片；<br />
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/6/a/6a62ecab.png"><br />
+2.2.目录旁边生成的对应bin文件夹名字就是全部素材；<br />
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/7/1/71f051a8.png"><br />
 
-
-Sprite_Inject功能除了导出图形素材之外还包含MOD修改封包，封包教程这里不提
-
-**拿RYUDAMON为例子为例子**<br />
-1.把bin文件修改名称和格式为dim.dim<br />
-<img src="https://livedoor.blogimg.jp/ruimusume/imgs/2/f/2f18c642.jpg"><br /><br />
-2.然后运行Sprite_Inject等待生成DIM文件夹<br />
-<img src="https://livedoor.blogimg.jp/ruimusume/imgs/d/1/d1bc283e.jpg"><br /><br />
-3.文件夹内就是这个bin的全部图形素材<br />
-<img src="https://livedoor.blogimg.jp/ruimusume/imgs/5/8/582cae6c.jpg">
+**怎么做 MOD**<br />
+1.打开  xxx\xxx_0_.BMP   （画图 / PS / Aseprite 都行）；<br />
+2.改图，但【不要改尺寸】，宽高必须和原图一模一样；<br />
+3.另存为 BMP，文件名在编号后面加 <b>_MOD</b>：xxx\xxx_0_MOD.BMP；<br />
+4.把同一个 DIM 文件再拖到本程序上运行一次；<br />
+5.会生成  xxx_MOD.DIM   这就是改好的文件；<br />
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/e/4/e41714f9.png">
