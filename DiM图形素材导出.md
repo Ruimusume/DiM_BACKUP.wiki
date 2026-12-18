@@ -7,6 +7,7 @@ DiM CARD bin Sprite Dump<br>
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/6/a/6a62ecab.png"><br />
 2.2.目录旁边生成的对应bin文件夹名字就是全部素材；<br />
 <img src="https://livedoor.blogimg.jp/ruimusume/imgs/7/1/71f051a8.png"><br />
+<img src="https://livedoor.blogimg.jp/ruimusume/imgs/a/1/a1368730.png">
 
 **怎么做 MOD**<br />
 1.打开  xxx\xxx_0_.BMP   （画图 / PS / Aseprite 都行）；<br />
